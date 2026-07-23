@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# PICO-8 backups and exports
+*.p8.bak
+*.p8.png.bak
+*.bin/
+*.html
+*.js
