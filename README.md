@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦇 Cave Diver
+# Cave Diver
 
 **An endless cave-flying survival game built in PICO-8**
 
